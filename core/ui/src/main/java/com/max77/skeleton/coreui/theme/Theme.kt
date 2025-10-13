@@ -1,6 +1,5 @@
-package com.max77.skeleton.ui.theme
+package com.max77.skeleton.coreui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

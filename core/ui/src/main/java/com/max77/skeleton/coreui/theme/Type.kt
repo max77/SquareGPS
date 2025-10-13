@@ -1,4 +1,4 @@
-package com.max77.skeleton.ui.theme
+package com.max77.skeleton.coreui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
