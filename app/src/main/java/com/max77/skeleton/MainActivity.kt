@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.systemBarsPadding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
 import com.max77.skeleton.coreui.theme.AndroidSkeletonTheme
+import com.max77.skeleton.navigation.NavigationScreen
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -19,7 +20,7 @@ class MainActivity : ComponentActivity() {
                 Scaffold(
                     modifier = Modifier.systemBarsPadding()
                 ) { innerPadding ->
-                    RootScreen(
+                    NavigationScreen(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
