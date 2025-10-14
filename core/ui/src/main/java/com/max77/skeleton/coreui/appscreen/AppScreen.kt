@@ -68,7 +68,7 @@ fun LoadingContentPreview() {
 fun SuccessContentPreview() {
     val successData = listOf("Item 1", "Item 2", "Item 3")
     AppScreen(viewState = ViewState.Success(successData)) { data ->
-        Column {
+        Column(modifier = Modifier.fillMaxSize()) {
             Text(text = "Success", fontSize = 20.sp, color = Color.Green)
             data.forEach { item ->
                 Text(text = item, fontSize = 16.sp)

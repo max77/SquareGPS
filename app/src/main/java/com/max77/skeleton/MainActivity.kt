@@ -9,7 +9,7 @@ import androidx.compose.foundation.layout.systemBarsPadding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
 import com.max77.skeleton.coreui.theme.AndroidSkeletonTheme
-import com.max77.skeleton.navigation.NavigationScreen
+import com.max77.skeleton.navigation.common.NavigationScreen
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

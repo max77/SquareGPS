@@ -43,11 +43,18 @@ android {
 }
 
 dependencies {
-    implementation(project(":core:data"))
     implementation(project(":core:ui"))
     implementation(project(":core:navigation"))
     implementation(project(":feature:tracker_list"))
     implementation(project(":feature:tracker_details"))
+    implementation(project(":feature:tracker_map"))
+
+    // These are intentionally breaking the Clean Architecture dependency rule
+    // in order to let the Koin injection work
+    implementation(project(":data:local"))
+    implementation(project(":data:remote"))
+    implementation(project(":data:repository"))
+    //
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
